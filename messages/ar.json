@@ -1,0 +1,107 @@
+{
+    "hero": {
+        "readMore": "اقرأ المزيد",
+        "askToCall": "اطلب الاتصال",
+        "slides": [
+            {
+                "title": "التميز القانوني",
+                "description": "تقديم خدمات قانونية شاملة بخبرة وتفان لعملائنا"
+            },
+            {
+                "title": "المحاماة المهنية",
+                "description": "نمثل مصالحك بنزاهة ومعايير مهنية عالية."
+            },
+            {
+                "title": "المرافعة المهنية",
+                "description": "نمثل مصالحك بنزاهة ومعايير مهنية عالية."
+            },
+            {
+                "title": "المرافعة المهنية",
+                "description": "نمثل مصالحك بنزاهة ومعايير مهنية عالية."
+            }
+        ]
+    },
+    "services": {
+        "legalConsultation": "خدمات الاستشارات القانونية",
+        "foreignInvestment": "خدمات الاستثمار الأجنبي",
+        "contracts": "العقود",
+        "notarization": "التوثيق",
+        "insurance": "التأمين",
+        "defenseInCases": "والدفاع في جميع القضايا",
+        "banksFinancial": "البنوك والمؤسسات المالية",
+        "corporateGovernance": "خدمات حوكمة الشركات",
+        "companiesLiquidation": "تصفية الشركات",
+        "internalRegulations": "اللوائح الداخلية للشركات",
+        "servicesForCompanies": "خدمات للشركات والمؤسسات",
+        "arbitration": "التحكيم",
+        "intellectualProperty": "الملكية الفكرية",
+        "corporateRestructuring": "إعادة هيكلة الشركات وإعادة التنظيم",
+        "establishingCompanies": "تأسيس الشركات الوطنية والأجنبية",
+        "commercialAgencies": "الوكالات التجارية",
+        "supportingVision": "دعم رؤية 2030",
+        "estates": "العقارات",
+        "generalConsultations": "الاستشارات القانونية العامة",
+        "corporateConsultations": "الاستشارات القانونية للشركات",
+        "individualConsultations": "الاستشارات القانونية للأفراد",
+        "back": "رجوع",
+        "viewDesignPattern": "عرض نمط التصميم",
+        "hideDesignPattern": "إخفاء نمط التصميم"
+    },
+    "team": {
+        "title": "فريقنا",
+        "description": "خبراء محترفون مكرسون لخدمة احتياجاتك القانونية.",
+        "members": {
+            "1": {
+                "name": "سارة أحمد",
+                "position": "شريك أول"
+            },
+            "2": {
+                "name": "جيمس ويلسون",
+                "position": "مستشار قانوني"
+            },
+            "3": {
+                "name": "إيلينا رودريغيز",
+                "position": "محامية شركات"
+            }
+        }
+    },
+    "testimonials": {
+        "title": "ماذا يقول عملاؤنا",
+        "description": "يتراوح عملاؤنا من المستثمرين الأفراد إلى الشركات المحلية والدولية وكذلك شركات فورتشن 500."
+    },
+    "footer": {
+        "subscribe": "اشترك في نشرتنا الإخبارية",
+        "emailPlaceholder": "البريد الإلكتروني",
+        "subscribeButton": "اشترك",
+        "contacts": "جهات الاتصال",
+        "rights": "© 2024 . جميع الحقوق محفوظة.",
+        "thankYou": "شكراً لك !",
+        "subscribedMessage": "لقد تم اشتراكك الآن..."
+    },
+    "nav": {
+        "home": "الرئيسية",
+        "aboutUs": "من نحن",
+        "services": "الخدمات",
+        "blog": "المدونة",
+        "ourTeam": "فريقنا",
+        "contactUs": "اتصل بنا",
+        "bookAppointment": "احجز موعد",
+        "ourStrategy": "استراتيجيتنا",
+        "ourAdvantages": "مزايانا",
+        "socialResponsibility": "المسؤولية الاجتماعية",
+        "ourServices": "خدماتنا"
+    },
+    "search": {
+        "placeholder": "ابحث عن الخدمات أو أعضاء الفريق...",
+        "noResults": "لم يتم العثور على نتائج",
+        "teamMembers": "أعضاء الفريق",
+        "services": "الخدمات",
+        "back": "رجوع",
+        "loading": "جاري التحميل...",
+        "readMore": "اقرأ المزيد",
+        "pagination": "الصفحات",
+        "page": "صفحة",
+        "of": "من",
+        "query": "بحث"
+    }
+}

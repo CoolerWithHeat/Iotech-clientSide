@@ -1,0 +1,107 @@
+{
+  "nav": {
+    "home": "Home",
+    "aboutUs": "About us",
+    "services": "Services",
+    "blog": "Blog",
+    "ourTeam": "Our Team",
+    "contactUs": "Contacts us",
+    "bookAppointment": "Book Appointment",
+    "ourStrategy": "Our Strategy",
+    "ourAdvantages": "Our Advantages",
+    "socialResponsibility": "Social Responsibility",
+    "ourServices": "Our Services"
+  },
+  "hero": {
+    "readMore": "Read More",
+    "askToCall": "Ask to call",
+    "slides": [
+      {
+        "title": "Lorem Ipsum",
+        "description": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s"
+      },
+      {
+        "title": "Lorem Ipsum",
+        "description": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s"
+      },
+      {
+        "title": "Professional Advocacy",
+        "description": "We represent your interests with integrity and high professional standards."
+      },
+      {
+        "title": "Professional Advocacy",
+        "description": "We represent your interests with integrity and high professional standards."
+      }
+    ]
+  },
+  "services": {
+    "legalConsultation": "Legal Consultation Services",
+    "foreignInvestment": "Foreign Investment Services",
+    "contracts": "Contracts",
+    "notarization": "Notarization",
+    "insurance": "Insurance",
+    "defenseInCases": "and Defense in All Cases",
+    "banksFinancial": "Banks and Financial Institutions",
+    "corporateGovernance": "Corporate Governance Services",
+    "companiesLiquidation": "Companies Liquidation",
+    "internalRegulations": "Internal Regulations for Companies",
+    "servicesForCompanies": "Services for Companies and Institutions",
+    "arbitration": "Arbitration",
+    "intellectualProperty": "Intellectual Property",
+    "corporateRestructuring": "Corporate Restructuring and Reorganization",
+    "establishingCompanies": "Establishing National and Foreign Companies",
+    "commercialAgencies": "Commercial Agencies",
+    "supportingVision": "Supporting Vision 2030",
+    "estates": "Estates",
+    "generalConsultations": "General Legal Consultations",
+    "corporateConsultations": "Corporate Legal Consultations",
+    "individualConsultations": "Individual Legal Consultations",
+    "back": "Back",
+    "viewDesignPattern": "View Design Pattern",
+    "hideDesignPattern": "Hide Design Pattern"
+  },
+  "team": {
+    "title": "Our Team",
+    "description": "Expert professionals dedicated to serving your legal needs.",
+    "members": {
+      "1": {
+        "name": "Sarah Ahmed",
+        "position": "Senior Partner"
+      },
+      "2": {
+        "name": "James Wilson",
+        "position": "Legal Consultant"
+      },
+      "3": {
+        "name": "Elena Rodriguez",
+        "position": "Corporate Lawyer"
+      }
+    }
+  },
+  "testimonials": {
+    "title": "What our clients are saying",
+    "description": "Our clients range from individual investors, to local, international as well as fortune 500 companies."
+  },
+  "footer": {
+    "subscribe": "Subscribe to our newsletter",
+    "emailPlaceholder": "Email",
+    "subscribeButton": "Subscribe",
+    "contacts": "Contacts",
+    "rights": "© 2024 . All rights reserved.",
+    "thankYou": "Thank You !",
+    "subscribedMessage": "you are now subscribed..."
+  },
+  "search": {
+    "placeholder": "Search for services or team members...",
+    "noResults": "No results found",
+    "teamMembers": "Team",
+    "services": "Services",
+    "back": "Back",
+    "loading": "Loading...",
+    "readMore": "Read more",
+    "pagination": "Pagination",
+    "page": "Page",
+    "of": "of",
+    "query": "Query"
+  }
+}
